@@ -1,5 +1,5 @@
 # URL Shortener
-
+![alt text](image.png)
 Spring Boot API (`api/demo`) + Vue 3 portal (`portal`).
 
 ## How it works
