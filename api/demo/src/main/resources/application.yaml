@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: demo
+
+
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:3306/urlShortener
+    username: root
+    password:
+
+  jpa:
+    hibernate:
+    ddl-auto: update
